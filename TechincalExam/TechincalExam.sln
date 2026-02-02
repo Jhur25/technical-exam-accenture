@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TechincalExam", "TechincalExam\TechincalExam.csproj", "{70839AA4-AB17-487C-A29F-CDCF25199AAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeMachineServiceTest", "CoffeeMachineServiceTest\CoffeeMachineServiceTest.csproj", "{22F4D316-C1AD-48F3-B4C5-0F9056E21176}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{70839AA4-AB17-487C-A29F-CDCF25199AAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70839AA4-AB17-487C-A29F-CDCF25199AAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70839AA4-AB17-487C-A29F-CDCF25199AAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70839AA4-AB17-487C-A29F-CDCF25199AAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22F4D316-C1AD-48F3-B4C5-0F9056E21176}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22F4D316-C1AD-48F3-B4C5-0F9056E21176}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22F4D316-C1AD-48F3-B4C5-0F9056E21176}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22F4D316-C1AD-48F3-B4C5-0F9056E21176}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6A60286-4A06-4D49-BEBE-275313AE603B}
+	EndGlobalSection
+EndGlobal

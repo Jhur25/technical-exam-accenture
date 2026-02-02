@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\utility\\coffeemachineexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\utility\\coffeemachineexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\services\\interface\\icoffeemachineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\services\\interface\\icoffeemachineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\services\\coffeemachineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\services\\coffeemachineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F4D316-C1AD-48F3-B4C5-0F9056E21176}|CoffeeMachineServiceTest\\CoffeeMachineServiceTest.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\coffeemachineservicetest\\coffeemachineservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F4D316-C1AD-48F3-B4C5-0F9056E21176}|CoffeeMachineServiceTest\\CoffeeMachineServiceTest.csproj|solutionrelative:coffeemachineservicetest\\coffeemachineservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\controllers\\coffeemachinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\controllers\\coffeemachinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\models\\responseresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\models\\responseresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\models\\weatherdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\models\\weatherdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\services\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\services\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\services\\interface\\iweatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\services\\interface\\iweatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|c:\\users\\rxg002\\source\\repos\\techincalexam\\techincalexam\\services\\interface\\idatetimeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70839AA4-AB17-487C-A29F-CDCF25199AAD}|TechincalExam\\TechincalExam.csproj|solutionrelative:techincalexam\\services\\interface\\idatetimeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoffeeMachineService.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\CoffeeMachineService.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Services\\CoffeeMachineService.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\CoffeeMachineService.cs",
+              "RelativeToolTip": "TechincalExam\\Services\\CoffeeMachineService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:27:54.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICoffeeMachineService.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\ICoffeeMachineService.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Services\\Interface\\ICoffeeMachineService.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\ICoffeeMachineService.cs",
+              "RelativeToolTip": "TechincalExam\\Services\\Interface\\ICoffeeMachineService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:21:09.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoffeeMachineServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\CoffeeMachineServiceTest\\CoffeeMachineServiceTests.cs",
+              "RelativeDocumentMoniker": "CoffeeMachineServiceTest\\CoffeeMachineServiceTests.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\CoffeeMachineServiceTest\\CoffeeMachineServiceTests.cs",
+              "RelativeToolTip": "CoffeeMachineServiceTest\\CoffeeMachineServiceTests.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwBEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T04:05:07.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoffeeMachineException.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Utility\\CoffeeMachineException.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Utility\\CoffeeMachineException.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Utility\\CoffeeMachineException.cs",
+              "RelativeToolTip": "TechincalExam\\Utility\\CoffeeMachineException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:18:58.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\appsettings.json",
+              "RelativeDocumentMoniker": "TechincalExam\\appsettings.json",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\appsettings.json",
+              "RelativeToolTip": "TechincalExam\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-02T07:18:57.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoffeeMachineController.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Controllers\\CoffeeMachineController.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Controllers\\CoffeeMachineController.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Controllers\\CoffeeMachineController.cs",
+              "RelativeToolTip": "TechincalExam\\Controllers\\CoffeeMachineController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:28:27.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherDataModel.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Models\\WeatherDataModel.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Models\\WeatherDataModel.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Models\\WeatherDataModel.cs",
+              "RelativeToolTip": "TechincalExam\\Models\\WeatherDataModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:28:25.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponseResultModel.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Models\\ResponseResultModel.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Models\\ResponseResultModel.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Models\\ResponseResultModel.cs",
+              "RelativeToolTip": "TechincalExam\\Models\\ResponseResultModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:28:26.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IWeatherService.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\IWeatherService.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Services\\Interface\\IWeatherService.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\IWeatherService.cs",
+              "RelativeToolTip": "TechincalExam\\Services\\Interface\\IWeatherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:27:30.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDateTimeProvider.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\IDateTimeProvider.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Services\\Interface\\IDateTimeProvider.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\Interface\\IDateTimeProvider.cs",
+              "RelativeToolTip": "TechincalExam\\Services\\Interface\\IDateTimeProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:13:26.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherService.cs",
+              "DocumentMoniker": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\WeatherService.cs",
+              "RelativeDocumentMoniker": "TechincalExam\\Services\\WeatherService.cs",
+              "ToolTip": "C:\\Users\\rxg002\\source\\repos\\TechincalExam\\TechincalExam\\Services\\WeatherService.cs",
+              "RelativeToolTip": "TechincalExam\\Services\\WeatherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:59:06.174Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
